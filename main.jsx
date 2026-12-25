@@ -98,7 +98,7 @@ function App(){
       <div className="brand"><div className="brand-mark">C</div><span>coins<span className="brand-dot">.</span>com</span><button className="mobile-close" onClick={()=>setMobileNav(false)}><X/></button></div>
       <div className="side-label">MENU</div>
       <nav>{nav.map(n=><button key={n.label} className={page===n.label?"active":""} onClick={()=>{setPage(n.label);setMobileNav(false);}}><n.icon size={18}/>{n.label}{n.label==="KYC verification"&&<span className="nav-new">NEW</span>}</button>)}</nav>
-      <div className="side-bottom"><div className="help-card"><CircleHelp size={18}/><b>Need help?</b><small>Visit our help center</small><button onClick={()=>notify("Help center link is not configured.")}>Get support <ArrowUpRight size={13}/></button></div><button className="profile" onClick={()=>setModal("profile")}><div className="avatar">JD</div><span><b>Jordan Davis</b><small>Personal account</small></span><MoreHorizontal size={18}/></button></div>
+      <div className="side-bottom"><div className="help-card"><CircleHelp size={18}/><b>Need help?</b><small>Visit our help center</small><button onClick={()=>notify("Help center link is not configured.")}>Get support <ArrowUpRight size={13}/></button></div><button className="profile" onClick={()=>setModal("profile")}><div className="avatar">JD</div><span><b>John hayes</b><small>Personal account</small></span><MoreHorizontal size={18}/></button></div>
     </aside>
     <main className="main">
       <header className="topbar"><button className="mobile-menu" onClick={()=>setMobileNav(true)}><Menu/></button><div className="crumb">Workspace <ChevronRight size={14}/> <b>{page}</b></div><div className="top-actions">
@@ -107,7 +107,7 @@ function App(){
         <button className={`editor-btn ${editor?"on":""}`} onClick={()=>setEditor(!editor)}><SlidersHorizontal size={16}/>{editor?"Exit editor":"Edit layout"}</button>
       </div></header>
       <div className="content">
-        <div className="welcome-row"><div><div className="eyebrow">THURSDAY, JUNE 27, 2024</div><h1>{title}{page==="Overview"&&<span className="wave"> ✨</span>}</h1><p>{page==="Overview"?"Here’s what’s happening with your portfolio today.":"Manage your digital assets from one place."}</p></div><button className="primary" onClick={()=>setModal("buy")}><Plus size={17}/> Buy crypto</button></div>
+        <div className="welcome-row"><div><div className="eyebrow">FRIDAY, DECEMBER 25, 2026</div><h1>{title}{page==="Overview"&&<span className="wave"> ✨</span>}</h1><p>{page==="Overview"?"Here’s what’s happening with your portfolio today.":"Manage your digital assets from one place."}</p></div><button className="primary" onClick={()=>setModal("buy")}><Plus size={17}/> Buy crypto</button></div>
         {editor&&<div className="editor-banner"><Sparkles size={17}/><div><b>Visual layout editor</b><span>Drag sections by their top handle. Hide sections or adjust the accent color below.</span></div><label>Accent <input type="color" value={accent} onChange={e=>setAccent(e.target.value)}/></label><button className="ghost small" onClick={()=>{setSections(["market","chart","quick","news"]);setHidden([]);setSectionTitle("Market overview");setAccent("#8b7cff");}}>Reset layout</button></div>}
         {page==="Overview"&&<>
           <div className="stats-grid">
