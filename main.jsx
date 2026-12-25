@@ -104,7 +104,7 @@ function App(){
       <header className="topbar"><button className="mobile-menu" onClick={()=>setMobileNav(true)}><Menu/></button><div className="crumb">Workspace <ChevronRight size={14}/> <b>{page}</b></div><div className="top-actions">
         <button className="icon-btn" onClick={()=>notify("You're all caught up.")}><Bell size={18}/><i/></button>
         <button className="icon-btn" onClick={()=>setModal("settings")}><Settings size={18}/></button>
-        
+       </div></header> 
       <div className="content">
         <div className="welcome-row"><div><div className="eyebrow">FRIDAY, DECEMBER 25, 2026</div><h1>{title}{page==="Overview"&&<span className="wave"> ✨</span>}</h1><p>{page==="Overview"?"Here’s what’s happening with your portfolio today.":"Manage your digital assets from one place."}</p></div><button className="primary" onClick={()=>setModal("buy")}><Plus size={17}/> Buy crypto</button></div>
               {page==="Overview"&&<>
